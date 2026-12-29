@@ -1,1 +1,7 @@
-.idea/out/*.iml*.classtarget/.DS_StoreThumbs.db
+.idea/
+out/
+*.iml
+*.class
+target/
+.DS_Store
+Thumbs.db
